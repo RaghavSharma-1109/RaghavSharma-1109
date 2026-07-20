@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Raghav 👋
 
-<!--
-**RaghavSharma-1109/RaghavSharma-1109** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student building toward backend software engineering, with a growing interest in applied ML.
 
-Here are some ideas to get you started:
+Right now I'm deep in a self-directed prep track — DSA, Python/OOP fundamentals, NumPy, and real project work — with an emphasis on writing code that's actually tested, not just working by luck.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**`api-data-fetcher`** is where a lot of that comes together: a multi-stage data pipeline with proper error handling and full pytest coverage, including failure branches — not just the happy path.
+
+---
+
+📌 **Currently working on:** backend fundamentals, DSA in C, and ML basics from scratch  
+🛠 **Comfortable with:** Python, NumPy, pytest, C  
+📫 **Open to:** internship opportunities and collaboration on backend/ML projects
